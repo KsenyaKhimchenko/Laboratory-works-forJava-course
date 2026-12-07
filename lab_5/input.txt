@@ -1,0 +1,4 @@
+Java is a programming language.
+I study at Kyiv Polytechnic Institute.
+This laboratory work is about input and output streams.
+Java supports object serialization.
